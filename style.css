@@ -1128,7 +1128,7 @@ ul {
 
   /* ===== HOME ===== */
   #home {
-    padding-top: 180px;
+    padding-top: 13.75rem;
   }
 
   .home {
@@ -1152,7 +1152,7 @@ ul {
   }
 
   .imagem {
-    margin: 20px 0 0;
+    margin: 20px 0 2rem 0;
     width: 100%;
   }
 
